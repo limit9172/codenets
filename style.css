@@ -1,0 +1,89 @@
+/* Extend Tailwind colors and fonts via tailwind.config in HTML, here only custom styles */
+
+.hero-gradient {
+    background: linear-gradient(135deg, #007BFF 0%, #00D4FF 100%);
+}
+
+.card-hover {
+    transition: all 0.3s ease;
+    transform: translateY(0);
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 123, 255, 0.1),
+        0 10px 10px -5px rgba(0, 123, 255, 0.04);
+}
+
+.service-icon {
+    background: linear-gradient(135deg, #007BFF 0%, #00D4FF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.testimonial-card {
+    transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: scale(1.02);
+}
+
+.pricing-card {
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.pricing-card:hover {
+    border-color: #007BFF;
+    box-shadow: 0 20px 25px -5px rgba(0, 123, 255, 0.1);
+}
+
+.floating-animation {
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.pulse-animation {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.8;
+    }
+}
+
+/* Chat styles */
+#chat-window {
+    scrollbar-width: thin;
+    scrollbar-color: #007bff #e5e7eb;
+}
+
+#chat-window::-webkit-scrollbar {
+    width: 8px;
+}
+
+#chat-window::-webkit-scrollbar-track {
+    background: #e5e7eb;
+    border-radius: 4px;
+}
+
+#chat-window::-webkit-scrollbar-thumb {
+    background-color: #007bff;
+    border-radius: 4px;
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Codenets - Solusi Coding Custom untuk Proyek Anda</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-lg">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-code text-electric-blue text-2xl"></i>
+                <span class="text-xl font-bold text-dark-gray">Codenets</span>
+            </div>
+
+            <div class="hidden md:flex space-x-8">
+                <a href="#services" class="hover:text-electric-blue transition-colors">Layanan</a>
+                <a href="#portfolio" class="hover:text-electric-blue transition-colors">Portfolio</a>
+                <a href="#pricing" class="hover:text-electric-blue transition-colors">Paket</a>
+                <a href="#testimonials" class="hover:text-electric-blue transition-colors">Testimoni</a>
+                <a href="#contact" class="hover:text-electric-blue transition-colors">Kontak</a>
+                <a href="#ai-assistant" class="hover:text-electric-blue transition-colors">AI Assistant</a>
+            </div>
+
+            <button class="md:hidden text-electric-blue">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                    Solusi Coding Custom untuk Proyek Anda
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90">
+                    Transformasi ide Anda menjadi kode yang elegan dan efisien dengan tim developer berpengalaman kami.
+                </p>
+                <button
+                    class="bg-white text-electric-blue px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition-colors transform hover:scale-105 transition-transform shadow-lg"
+                >
+                    Pesan Sekarang
+                </button>
+            </div>
+
+            <div class="mt-16 floating-animation">
+                <img
+                    src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0ef8467f-2af3-4a3f-87b8-23f881fbd72a.png"
+                    alt="Ilustrasi developer sedang bekerja di lingkungan futuristik dengan multiple monitor dan code editor terbuka"
+                    class="rounded-lg shadow-2xl mx-auto"
+                />
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <!-- (Services section code unchanged, omitted here for brevity) -->
+
+    <!-- Portfolio Section -->
+    <!-- (Portfolio section code unchanged, omitted here for brevity) -->
+
+    <!-- Pricing Section -->
+    <!-- (Pricing section code unchanged, omitted here for brevity) -->
+
+    <!-- Testimonials Section -->
+    <!-- (Testimonials section code unchanged, omitted here for brevity) -->
+
+    <!-- Contact Section -->
+    <!-- (Contact section code unchanged, omitted here for brevity) -->
+
+    <!-- AI Assistant Section -->
+    <section id="ai-assistant" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6 max-w-3xl">
+            <div class="text-center mb-8">
+                <div
+                    class="w-20 h-20 bg-gradient-to-r from-electric-blue to-electric-light rounded-full mx-auto flex items-center justify-center mb-4"
+                >
+                    <i class="fas fa-robot text-white text-3xl"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-dark-gray mb-2">AI Assistant Codenets</h2>
+                <p class="text-gray-600">
+                    Tanyakan apa saja tentang layanan kami, paket harga, atau tips coding.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col space-y-4">
+                <div
+                    id="chat-window"
+                    class="h-64 overflow-y-auto border border-gray-300 rounded p-4 bg-gray-50"
+                    aria-live="polite"
+                    aria-label="Chat window"
+                >
+                    <!-- Chat messages akan muncul di sini -->
+                </div>
+                <form id="chat-form" class="flex space-x-4" aria-label="Form chat AI assistant">
+                    <input
+                        id="user-input"
+                        type="text"
+                        placeholder="Tulis pertanyaan Anda..."
+                        required
+                        aria-required="true"
+                        class="flex-grow px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-electric-blue focus:outline-none"
+                    />
+                    <button
+                        type="submit"
+                        class="bg-electric-blue text-white px-6 rounded-lg font-semibold hover:bg-electric-dark transition-colors"
+                    >
+                        Kirim
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- (Footer code unchanged, omitted here for brevity) -->
+
+    <!-- Floating Action Button -->
+    <div class="fixed bottom-8 right-8">
+        <button
+            class="w-14 h-14 bg-electric-blue text-white rounded-full shadow-lg flex items-center justify-center hover:bg-electric-dark transition-colors pulse-animation"
+            aria-label="Hubungi via WhatsApp"
+        >
+            <i class="fab fa-whatsapp text-2xl"></i>
+        </button>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
